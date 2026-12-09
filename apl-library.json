@@ -1,20 +1,20 @@
 {
-  "name": "pretty_midi",
-  "package": "pretty_midi",
-  "version": "1.0.0",
-  "title": "مكتبة pretty_midi — مكتبة pretty_midi للغة APL للغة APL",
-  "description": "مكتبة pretty_midi للغة APL. كلمات عربية للغة APL تلف حزمة pretty_midi.",
-  "entry": "pretty_midi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pretty_midi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pretty_midi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pretty_midi"
+ "name": "pretty_midi",
+ "package": "pretty_midi",
+ "version": "1.0.0",
+ "title": "مكتبة pretty_midi للغة APL",
+ "description": "مكتبة pretty_midi للغة APL. كلمات عربية للغة APL تلف حزمة pretty_midi.",
+ "entry": "pretty_midi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pretty_midi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pretty_midi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pretty_midi"
 }
