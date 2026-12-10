@@ -3,7 +3,7 @@
  "package": "pretty_midi",
  "version": "1.0.0",
  "title": "مكتبة pretty_midi للغة APL",
- "description": "مكتبة pretty_midi للغة APL. كلمات عربية للغة APL تلف حزمة pretty_midi.",
+ "description": "معالجة ملفات MIDI بأسماء عربية: النوتات والآلات والتوليف.",
  "entry": "pretty_midi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
