@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pretty_midi للغة APL
 
 مكتبة pretty_midi للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pretty_midi`.
